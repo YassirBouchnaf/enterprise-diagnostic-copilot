@@ -22,3 +22,12 @@ Page numbers are the ones shown by the PDF viewer.
 | 8 |453| diagram |the oil system (or oil lines, oil pump housing, oil bores in the housing).|
 | 9 |452| diagram |Bowden cable routing|
 | 10 |457| symbols |Readings are taken with a fully open throttle valve at engine oil temperature between 30 °C and 70 °C (90 °F to 160 °F)|
+
+
+## Printed number vs viewer number (Airframe book)
+
+| Viewer page | Printed page |
+|---|---|
+| 20 |xix|
+| 513 |9-97|
+| 954 |16-43|
