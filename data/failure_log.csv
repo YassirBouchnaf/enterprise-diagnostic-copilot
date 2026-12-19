@@ -1,0 +1,601 @@
+id,date,aircraft_id,engine_model,system,component,error_code,symptom,root_cause,action_taken,parts_replaced,downtime_hours,technician_id
+FL-0001,2024-01-01,FX-109,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Loose fitting,"Retorqued fitting, checked for leaks",None,3.7,T03
+FL-0002,2024-01-04,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,5.8,T05
+FL-0003,2024-01-10,FX-105,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,6.5,T05
+FL-0004,2024-01-10,FX-113,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,3.8,T02
+FL-0005,2024-01-13,FX-102,TF-450,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Low oil quantity,"Serviced oil, checked for leaks",None,7.9,T03
+FL-0006,2024-01-13,FX-108,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,5.4,T08
+FL-0007,2024-01-16,FX-101,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,5.5,T10
+FL-0008,2024-01-16,FX-106,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,3.3,T12
+FL-0009,2024-01-17,FX-111,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,2.0,T01
+FL-0010,2024-01-18,FX-109,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,6.0,T11
+FL-0011,2024-01-18,FX-113,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Clogged filter element,Replaced oil filter,Oil filter element,3.3,T05
+FL-0012,2024-01-19,FX-109,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,5.5,T04
+FL-0013,2024-01-20,FX-115,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Oil pump wear,Replaced oil pump,Oil pump,3.5,T09
+FL-0014,2024-01-21,FX-107,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,6.3,T08
+FL-0015,2024-01-21,FX-115,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,2.0,T05
+FL-0016,2024-01-22,FX-102,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Loose fitting,"Retorqued fitting, checked for leaks",None,4.9,T10
+FL-0017,2024-01-23,FX-115,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Oil pump wear,Replaced oil pump,Oil pump,8.0,T11
+FL-0018,2024-01-24,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.1,T02
+FL-0019,2024-01-27,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Seized piston,Replaced brake piston and seals,Brake piston kit,4.6,T05
+FL-0020,2024-01-28,FX-109,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,4.8,T04
+FL-0021,2024-02-04,FX-105,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,7.1,T02
+FL-0022,2024-02-05,FX-107,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,4.0,T10
+FL-0023,2024-02-06,FX-107,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,5.5,T06
+FL-0024,2024-02-08,FX-103,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,6.4,T02
+FL-0025,2024-02-08,FX-103,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Clogged inlet screen,Cleaned inlet screen,None,2.4,T10
+FL-0026,2024-02-11,FX-112,TF-450,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bypass valve stuck,Replaced bypass valve,Bypass valve,1.9,T03
+FL-0027,2024-02-12,FX-109,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Corroded linkage,Replaced linkage bolt,Linkage bolt,7.6,T11
+FL-0028,2024-02-13,FX-106,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Harness connector corroded,Cleaned and resealed connector,None,8.1,T10
+FL-0029,2024-02-22,FX-111,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,1.8,T05
+FL-0030,2024-02-22,FX-111,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,5.9,T05
+FL-0031,2024-02-23,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Air in brake line,Bled brake system,None,2.5,T09
+FL-0032,2024-02-23,FX-109,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,2.7,T01
+FL-0033,2024-02-23,FX-111,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,5.8,T12
+FL-0034,2024-02-24,FX-107,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Oil pump wear,Replaced oil pump,Oil pump,2.6,T04
+FL-0035,2024-02-25,FX-108,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,3.1,T10
+FL-0036,2024-02-27,FX-109,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Clogged inlet screen,Cleaned inlet screen,None,4.1,T02
+FL-0037,2024-02-27,FX-114,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,5.8,T10
+FL-0038,2024-02-28,FX-105,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,1.2,T06
+FL-0039,2024-02-28,FX-109,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,6.0,T11
+FL-0040,2024-02-29,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.5,T01
+FL-0041,2024-02-29,FX-108,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,4.2,T12
+FL-0042,2024-02-29,FX-113,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,6.9,T09
+FL-0043,2024-02-29,FX-114,TF-450,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,6.0,T02
+FL-0044,2024-03-01,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,2.1,T12
+FL-0045,2024-03-01,FX-109,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,5.1,T11
+FL-0046,2024-03-01,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,4.0,T12
+FL-0047,2024-03-02,FX-102,TF-450,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Seized piston,Replaced brake piston and seals,Brake piston kit,5.7,T08
+FL-0048,2024-03-02,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.7,T10
+FL-0049,2024-03-03,FX-111,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,4.4,T02
+FL-0050,2024-03-04,FX-115,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,3.8,T09
+FL-0051,2024-03-06,FX-102,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Air in brake line,Bled brake system,None,3.3,T11
+FL-0052,2024-03-06,FX-105,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,2.1,T08
+FL-0053,2024-03-08,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.0,T11
+FL-0054,2024-03-11,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.6,T04
+FL-0055,2024-03-11,FX-111,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,4.0,T01
+FL-0056,2024-03-14,FX-111,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Clogged inlet screen,Cleaned inlet screen,None,3.6,T07
+FL-0057,2024-03-16,FX-106,TF-450,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Low oil quantity,"Serviced oil, checked for leaks",None,3.9,T01
+FL-0058,2024-03-16,FX-107,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,3.3,T03
+FL-0059,2024-03-18,FX-101,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,11.6,T03
+FL-0060,2024-03-20,FX-112,TF-450,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Proximity switch misadjusted,Adjusted and tested switch,None,11.3,T01
+FL-0061,2024-03-23,FX-108,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,5.3,T02
+FL-0062,2024-03-25,FX-109,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.2,T07
+FL-0063,2024-03-27,FX-106,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,6.0,T01
+FL-0064,2024-03-28,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,9.0,T09
+FL-0065,2024-03-28,FX-111,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.0,T07
+FL-0066,2024-03-30,FX-115,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,4.3,T09
+FL-0067,2024-04-02,FX-102,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,6.7,T07
+FL-0068,2024-04-02,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,2.6,T05
+FL-0069,2024-04-03,FX-106,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,2.0,T08
+FL-0070,2024-04-03,FX-114,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.0,T01
+FL-0071,2024-04-04,FX-106,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.3,T06
+FL-0072,2024-04-04,FX-115,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Worn pump bearing,Replaced boost pump,Fuel boost pump,4.5,T01
+FL-0073,2024-04-08,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.5,T03
+FL-0074,2024-04-09,FX-106,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,3.8,T06
+FL-0075,2024-04-10,FX-106,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Clogged filter element,Replaced oil filter,Oil filter element,2.7,T06
+FL-0076,2024-04-10,FX-114,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,1.2,T02
+FL-0077,2024-04-11,FX-110,TF-450,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Proximity switch misadjusted,Adjusted and tested switch,None,10.3,T11
+FL-0078,2024-04-11,FX-114,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.9,T09
+FL-0079,2024-04-12,FX-110,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,5.5,T02
+FL-0080,2024-04-14,FX-102,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,2.5,T05
+FL-0081,2024-04-14,FX-104,TF-450,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Proximity switch misadjusted,Adjusted and tested switch,None,9.9,T04
+FL-0082,2024-04-15,FX-109,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,2.1,T09
+FL-0083,2024-04-17,FX-106,TF-450,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Corroded linkage,Replaced linkage bolt,Linkage bolt,10.9,T07
+FL-0084,2024-04-18,FX-113,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Oil pump wear,Replaced oil pump,Oil pump,5.4,T05
+FL-0085,2024-04-18,FX-114,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,4.6,T11
+FL-0086,2024-04-19,FX-115,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,11.3,T03
+FL-0087,2024-04-20,FX-106,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,8.0,T07
+FL-0088,2024-04-21,FX-105,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.6,T12
+FL-0089,2024-04-25,FX-109,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,4.5,T10
+FL-0090,2024-04-26,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Worn brake discs,Replaced brake disc stack,Brake disc set,2.1,T08
+FL-0091,2024-04-27,FX-112,TF-450,Engine,Engine oil system,ENG-601,Low oil pressure indication,Low oil quantity,"Serviced oil, checked for leaks",None,6.7,T05
+FL-0092,2024-04-29,FX-109,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,4.7,T10
+FL-0093,2024-04-30,FX-105,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,4.1,T06
+FL-0094,2024-04-30,FX-115,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,3.0,T12
+FL-0095,2024-05-02,FX-104,TF-450,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Corroded linkage,Replaced linkage bolt,Linkage bolt,10.9,T09
+FL-0096,2024-05-03,FX-110,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,9.6,T03
+FL-0097,2024-05-04,FX-112,TF-450,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Proximity switch misadjusted,Adjusted and tested switch,None,4.2,T10
+FL-0098,2024-05-04,FX-113,TF-300,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,4.1,T03
+FL-0099,2024-05-07,FX-108,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.6,T08
+FL-0100,2024-05-07,FX-114,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Worn pump bearing,Replaced boost pump,Fuel boost pump,4.1,T03
+FL-0101,2024-05-08,FX-109,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Loose fitting,"Retorqued fitting, checked for leaks",None,5.1,T09
+FL-0102,2024-05-09,FX-108,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,3.5,T06
+FL-0103,2024-05-10,FX-105,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Corroded linkage,Replaced linkage bolt,Linkage bolt,5.5,T07
+FL-0104,2024-05-10,FX-111,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Clogged inlet screen,Cleaned inlet screen,None,4.7,T11
+FL-0105,2024-05-12,FX-107,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Worn pump bearing,Replaced boost pump,Fuel boost pump,3.5,T09
+FL-0106,2024-05-13,FX-106,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.3,T06
+FL-0107,2024-05-13,FX-107,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Low oil quantity,"Serviced oil, checked for leaks",None,3.4,T06
+FL-0108,2024-05-14,FX-115,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,7.2,T03
+FL-0109,2024-05-15,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,2.3,T08
+FL-0110,2024-05-15,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.6,T04
+FL-0111,2024-05-16,FX-114,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,6.9,T02
+FL-0112,2024-05-18,FX-109,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,5.1,T10
+FL-0113,2024-05-20,FX-101,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,6.0,T07
+FL-0114,2024-05-20,FX-102,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,3.0,T07
+FL-0115,2024-05-21,FX-109,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,2.6,T12
+FL-0116,2024-05-22,FX-108,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,7.6,T08
+FL-0117,2024-05-23,FX-104,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,4.5,T04
+FL-0118,2024-05-23,FX-106,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,8.0,T03
+FL-0119,2024-05-23,FX-106,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,6.7,T09
+FL-0120,2024-05-24,FX-110,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Seized piston,Replaced brake piston and seals,Brake piston kit,5.7,T11
+FL-0121,2024-05-25,FX-110,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,6.9,T08
+FL-0122,2024-05-26,FX-115,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,1.9,T02
+FL-0123,2024-05-27,FX-108,TF-450,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Worn pump bearing,Replaced boost pump,Fuel boost pump,3.6,T02
+FL-0124,2024-05-31,FX-114,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,4.7,T05
+FL-0125,2024-06-03,FX-113,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,2.0,T01
+FL-0126,2024-06-04,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Overloaded circuit,"Reduced load, tested circuit",None,2.5,T03
+FL-0127,2024-06-05,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Air in brake line,Bled brake system,None,4.7,T02
+FL-0128,2024-06-05,FX-108,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,4.6,T10
+FL-0129,2024-06-06,FX-102,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,5.7,T12
+FL-0130,2024-06-06,FX-110,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Fuel nozzle fouling,Cleaned fuel nozzles,None,4.2,T10
+FL-0131,2024-06-07,FX-107,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Overloaded circuit,"Reduced load, tested circuit",None,3.7,T08
+FL-0132,2024-06-08,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.2,T10
+FL-0133,2024-06-08,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.6,T08
+FL-0134,2024-06-09,FX-109,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,2.0,T12
+FL-0135,2024-06-10,FX-112,TF-450,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,7.5,T08
+FL-0136,2024-06-11,FX-109,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,6.5,T08
+FL-0137,2024-06-12,FX-105,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,9.6,T05
+FL-0138,2024-06-12,FX-108,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Harness connector corroded,Cleaned and resealed connector,None,5.8,T12
+FL-0139,2024-06-12,FX-110,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,2.4,T04
+FL-0140,2024-06-12,FX-112,TF-450,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Failed pump motor,Replaced boost pump,Fuel boost pump,5.8,T10
+FL-0141,2024-06-13,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.4,T02
+FL-0142,2024-06-14,FX-111,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,7.4,T12
+FL-0143,2024-06-16,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.8,T11
+FL-0144,2024-06-17,FX-115,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,4.3,T05
+FL-0145,2024-06-18,FX-112,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,5.6,T07
+FL-0146,2024-06-19,FX-114,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,2.2,T04
+FL-0147,2024-06-23,FX-111,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,5.4,T07
+FL-0148,2024-06-26,FX-115,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,4.2,T05
+FL-0149,2024-06-28,FX-115,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,5.9,T01
+FL-0150,2024-06-28,FX-115,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,6.8,T09
+FL-0151,2024-07-03,FX-107,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Clogged inlet screen,Cleaned inlet screen,None,2.1,T01
+FL-0152,2024-07-09,FX-107,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.8,T01
+FL-0153,2024-07-10,FX-107,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,5.0,T06
+FL-0154,2024-07-10,FX-113,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Low oil quantity,"Serviced oil, checked for leaks",None,4.2,T08
+FL-0155,2024-07-12,FX-103,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Proximity switch misadjusted,Adjusted and tested switch,None,11.5,T02
+FL-0156,2024-07-13,FX-112,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.3,T09
+FL-0157,2024-07-14,FX-113,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,3.4,T11
+FL-0158,2024-07-15,FX-112,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,1.6,T05
+FL-0159,2024-07-15,FX-113,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Air in brake line,Bled brake system,None,2.9,T03
+FL-0160,2024-07-16,FX-103,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,1.4,T02
+FL-0161,2024-07-16,FX-104,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,3.3,T09
+FL-0162,2024-07-18,FX-110,TF-450,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Corroded linkage,Replaced linkage bolt,Linkage bolt,6.9,T02
+FL-0163,2024-07-18,FX-111,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Corroded linkage,Replaced linkage bolt,Linkage bolt,9.7,T08
+FL-0164,2024-07-22,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,2.8,T09
+FL-0165,2024-07-24,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.7,T12
+FL-0166,2024-07-26,FX-115,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,3.3,T03
+FL-0167,2024-07-30,FX-102,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Worn pump bearing,Replaced boost pump,Fuel boost pump,2.7,T02
+FL-0168,2024-07-31,FX-106,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,2.8,T02
+FL-0169,2024-08-02,FX-102,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,6.9,T12
+FL-0170,2024-08-03,FX-105,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,4.6,T08
+FL-0171,2024-08-04,FX-104,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Harness connector corroded,Cleaned and resealed connector,None,9.4,T12
+FL-0172,2024-08-05,FX-110,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Seized piston,Replaced brake piston and seals,Brake piston kit,2.6,T04
+FL-0173,2024-08-07,FX-101,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Corroded linkage,Replaced linkage bolt,Linkage bolt,5.6,T02
+FL-0174,2024-08-08,FX-107,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,6.5,T06
+FL-0175,2024-08-08,FX-113,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,6.0,T07
+FL-0176,2024-08-11,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.5,T07
+FL-0177,2024-08-11,FX-108,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,4.8,T10
+FL-0178,2024-08-13,FX-109,TF-300,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bypass valve stuck,Replaced bypass valve,Bypass valve,3.0,T07
+FL-0179,2024-08-14,FX-112,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,4.0,T02
+FL-0180,2024-08-14,FX-113,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.9,T04
+FL-0181,2024-08-15,FX-111,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,4.1,T07
+FL-0182,2024-08-15,FX-114,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,3.2,T06
+FL-0183,2024-08-16,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.0,T05
+FL-0184,2024-08-16,FX-113,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Worn brake discs,Replaced brake disc stack,Brake disc set,2.1,T07
+FL-0185,2024-08-17,FX-101,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,3.6,T01
+FL-0186,2024-08-20,FX-115,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,6.5,T02
+FL-0187,2024-08-23,FX-115,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,3.3,T05
+FL-0188,2024-08-25,FX-105,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,3.7,T12
+FL-0189,2024-08-26,FX-104,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,3.3,T06
+FL-0190,2024-08-27,FX-102,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,7.5,T07
+FL-0191,2024-08-30,FX-104,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,6.0,T06
+FL-0192,2024-08-31,FX-102,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,3.7,T04
+FL-0193,2024-09-03,FX-110,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.2,T10
+FL-0194,2024-09-05,FX-112,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,3.3,T11
+FL-0195,2024-09-06,FX-103,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,6.6,T06
+FL-0196,2024-09-06,FX-108,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,8.9,T05
+FL-0197,2024-09-07,FX-101,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Worn pump bearing,Replaced boost pump,Fuel boost pump,2.2,T07
+FL-0198,2024-09-07,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.4,T08
+FL-0199,2024-09-09,FX-115,TF-300,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Corroded linkage,Replaced linkage bolt,Linkage bolt,8.6,T10
+FL-0200,2024-09-10,FX-114,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Clogged filter element,Replaced oil filter,Oil filter element,3.7,T09
+FL-0201,2024-09-11,FX-106,TF-450,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,5.5,T08
+FL-0202,2024-09-11,FX-114,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,2.1,T07
+FL-0203,2024-09-12,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.2,T08
+FL-0204,2024-09-15,FX-103,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,11.5,T02
+FL-0205,2024-09-15,FX-110,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,6.1,T07
+FL-0206,2024-09-15,FX-114,TF-450,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,4.3,T01
+FL-0207,2024-09-16,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.5,T02
+FL-0208,2024-09-18,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,1.9,T01
+FL-0209,2024-09-22,FX-113,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Failed pump motor,Replaced boost pump,Fuel boost pump,2.7,T12
+FL-0210,2024-09-23,FX-106,TF-450,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,3.3,T02
+FL-0211,2024-09-26,FX-101,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Air in brake line,Bled brake system,None,3.4,T08
+FL-0212,2024-09-28,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.2,T07
+FL-0213,2024-09-29,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.0,T01
+FL-0214,2024-09-30,FX-104,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,4.8,T11
+FL-0215,2024-09-30,FX-104,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Loose fitting,"Retorqued fitting, checked for leaks",None,6.8,T10
+FL-0216,2024-09-30,FX-111,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Fuel nozzle fouling,Cleaned fuel nozzles,None,8.4,T02
+FL-0217,2024-09-30,FX-114,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,1.1,T12
+FL-0218,2024-10-01,FX-104,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,5.6,T02
+FL-0219,2024-10-05,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.7,T08
+FL-0220,2024-10-07,FX-112,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,4.2,T09
+FL-0221,2024-10-07,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,1.9,T07
+FL-0222,2024-10-08,FX-101,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Low oil quantity,"Serviced oil, checked for leaks",None,3.5,T12
+FL-0223,2024-10-08,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.7,T01
+FL-0224,2024-10-08,FX-105,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.3,T03
+FL-0225,2024-10-09,FX-101,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,4.4,T01
+FL-0226,2024-10-10,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Worn brake discs,Replaced brake disc stack,Brake disc set,4.6,T09
+FL-0227,2024-10-10,FX-104,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,5.8,T11
+FL-0228,2024-10-12,FX-114,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,3.4,T07
+FL-0229,2024-10-12,FX-114,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Worn brushes,Replaced generator brushes,Brush set,7.3,T08
+FL-0230,2024-10-13,FX-108,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,5.3,T11
+FL-0231,2024-10-16,FX-102,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.3,T06
+FL-0232,2024-10-16,FX-109,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,4.3,T05
+FL-0233,2024-10-18,FX-112,TF-450,Engine,Engine oil system,ENG-601,Low oil pressure indication,Low oil quantity,"Serviced oil, checked for leaks",None,6.7,T11
+FL-0234,2024-10-19,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,2.3,T03
+FL-0235,2024-10-24,FX-113,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Clogged filter element,Replaced oil filter,Oil filter element,1.2,T06
+FL-0236,2024-10-26,FX-101,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,5.5,T11
+FL-0237,2024-10-27,FX-108,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,4.4,T01
+FL-0238,2024-10-28,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.9,T10
+FL-0239,2024-10-28,FX-112,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,2.5,T01
+FL-0240,2024-10-28,FX-113,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,4.2,T02
+FL-0241,2024-10-29,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.9,T04
+FL-0242,2024-10-29,FX-108,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,2.2,T02
+FL-0243,2024-11-02,FX-111,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Failed pump motor,Replaced boost pump,Fuel boost pump,5.7,T03
+FL-0244,2024-11-03,FX-111,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,5.0,T06
+FL-0245,2024-11-04,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Air in brake line,Bled brake system,None,3.1,T02
+FL-0246,2024-11-05,FX-106,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,2.1,T03
+FL-0247,2024-11-09,FX-112,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,5.3,T08
+FL-0248,2024-11-10,FX-107,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,1.4,T07
+FL-0249,2024-11-12,FX-110,TF-450,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,9.3,T12
+FL-0250,2024-11-14,FX-112,TF-450,Engine,Oil filter,ENG-655,Metal particles on chip detector,Clogged filter element,Replaced oil filter,Oil filter element,3.2,T02
+FL-0251,2024-11-16,FX-110,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,6.3,T12
+FL-0252,2024-11-16,FX-111,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Worn pump bearing,Replaced boost pump,Fuel boost pump,4.5,T08
+FL-0253,2024-11-17,FX-104,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,1.5,T06
+FL-0254,2024-11-19,FX-110,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,8.6,T11
+FL-0255,2024-11-21,FX-107,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,6.5,T07
+FL-0256,2024-11-22,FX-112,TF-450,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bypass valve stuck,Replaced bypass valve,Bypass valve,3.3,T04
+FL-0257,2024-11-23,FX-107,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Seized piston,Replaced brake piston and seals,Brake piston kit,3.1,T10
+FL-0258,2024-11-24,FX-112,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Air in brake line,Bled brake system,None,3.1,T10
+FL-0259,2024-11-28,FX-104,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,8.9,T04
+FL-0260,2024-11-30,FX-107,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,2.0,T04
+FL-0261,2024-12-02,FX-114,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,5.9,T05
+FL-0262,2024-12-05,FX-103,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,5.0,T01
+FL-0263,2024-12-05,FX-114,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,9.6,T05
+FL-0264,2024-12-06,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.0,T06
+FL-0265,2024-12-06,FX-108,TF-450,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Proximity switch misadjusted,Adjusted and tested switch,None,8.4,T07
+FL-0266,2024-12-09,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.7,T09
+FL-0267,2024-12-10,FX-105,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Fuel nozzle fouling,Cleaned fuel nozzles,None,6.6,T12
+FL-0268,2024-12-10,FX-111,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,2.2,T03
+FL-0269,2024-12-12,FX-108,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,6.8,T02
+FL-0270,2024-12-14,FX-106,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,3.1,T09
+FL-0271,2024-12-14,FX-113,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Loose fitting,"Retorqued fitting, checked for leaks",None,6.7,T01
+FL-0272,2024-12-21,FX-106,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,3.1,T05
+FL-0273,2024-12-22,FX-112,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,3.9,T04
+FL-0274,2024-12-23,FX-104,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.8,T01
+FL-0275,2024-12-25,FX-115,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,1.0,T10
+FL-0276,2024-12-26,FX-102,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,5.4,T03
+FL-0277,2024-12-26,FX-103,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Clogged filter element,Replaced oil filter,Oil filter element,3.2,T11
+FL-0278,2024-12-28,FX-106,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,6.1,T10
+FL-0279,2024-12-29,FX-111,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,1.7,T10
+FL-0280,2024-12-29,FX-113,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,7.6,T03
+FL-0281,2024-12-31,FX-112,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,4.3,T03
+FL-0282,2025-01-01,FX-102,TF-450,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Seized piston,Replaced brake piston and seals,Brake piston kit,5.9,T08
+FL-0283,2025-01-01,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.3,T11
+FL-0284,2025-01-05,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.1,T08
+FL-0285,2025-01-06,FX-101,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,5.5,T04
+FL-0286,2025-01-07,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.6,T06
+FL-0287,2025-01-08,FX-114,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,2.5,T04
+FL-0288,2025-01-09,FX-115,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Proximity switch misadjusted,Adjusted and tested switch,None,10.1,T01
+FL-0289,2025-01-11,FX-106,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,2.7,T10
+FL-0290,2025-01-12,FX-108,TF-450,Engine,Engine oil system,ENG-601,Low oil pressure indication,Oil pump wear,Replaced oil pump,Oil pump,4.0,T07
+FL-0291,2025-01-14,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.3,T03
+FL-0292,2025-01-17,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.2,T07
+FL-0293,2025-01-17,FX-104,TF-450,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Worn pump bearing,Replaced boost pump,Fuel boost pump,5.1,T10
+FL-0294,2025-01-18,FX-104,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,5.7,T06
+FL-0295,2025-01-18,FX-105,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,5.6,T09
+FL-0296,2025-01-20,FX-103,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Proximity switch misadjusted,Adjusted and tested switch,None,5.5,T08
+FL-0297,2025-01-24,FX-110,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,2.4,T04
+FL-0298,2025-01-24,FX-114,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,3.7,T03
+FL-0299,2025-01-25,FX-102,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,5.4,T12
+FL-0300,2025-01-25,FX-105,TF-300,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bypass valve stuck,Replaced bypass valve,Bypass valve,4.3,T02
+FL-0301,2025-01-25,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,9.0,T05
+FL-0302,2025-01-27,FX-102,TF-450,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Proximity switch misadjusted,Adjusted and tested switch,None,5.1,T11
+FL-0303,2025-01-27,FX-103,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Corroded linkage,Replaced linkage bolt,Linkage bolt,7.4,T11
+FL-0304,2025-01-27,FX-109,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,3.0,T02
+FL-0305,2025-01-29,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.1,T07
+FL-0306,2025-01-30,FX-106,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,6.0,T04
+FL-0307,2025-02-03,FX-106,TF-450,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Proximity switch misadjusted,Adjusted and tested switch,None,10.8,T09
+FL-0308,2025-02-07,FX-103,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,4.2,T09
+FL-0309,2025-02-09,FX-104,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Harness connector corroded,Cleaned and resealed connector,None,3.9,T08
+FL-0310,2025-02-09,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.1,T05
+FL-0311,2025-02-09,FX-114,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,3.1,T11
+FL-0312,2025-02-10,FX-110,TF-450,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Low oil quantity,"Serviced oil, checked for leaks",None,7.8,T01
+FL-0313,2025-02-11,FX-102,TF-450,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Proximity switch misadjusted,Adjusted and tested switch,None,7.8,T05
+FL-0314,2025-02-11,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,6.0,T08
+FL-0315,2025-02-11,FX-115,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,4.5,T07
+FL-0316,2025-02-13,FX-111,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,3.9,T07
+FL-0317,2025-02-14,FX-105,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,8.7,T08
+FL-0318,2025-02-14,FX-108,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,2.6,T09
+FL-0319,2025-02-14,FX-113,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,2.1,T10
+FL-0320,2025-02-15,FX-101,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,2.3,T08
+FL-0321,2025-02-16,FX-111,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,8.1,T12
+FL-0322,2025-02-17,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.2,T11
+FL-0323,2025-02-18,FX-103,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,6.3,T02
+FL-0324,2025-02-18,FX-105,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,3.1,T03
+FL-0325,2025-02-18,FX-108,TF-450,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Worn pump bearing,Replaced boost pump,Fuel boost pump,4.5,T11
+FL-0326,2025-02-20,FX-102,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.9,T12
+FL-0327,2025-02-21,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.0,T07
+FL-0328,2025-02-22,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,5.1,T10
+FL-0329,2025-02-24,FX-115,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,3.6,T10
+FL-0330,2025-02-25,FX-112,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,5.1,T04
+FL-0331,2025-02-26,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.1,T09
+FL-0332,2025-02-26,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,1.1,T07
+FL-0333,2025-02-27,FX-106,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,2.3,T12
+FL-0334,2025-02-27,FX-107,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,7.9,T06
+FL-0335,2025-03-01,FX-106,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,3.1,T09
+FL-0336,2025-03-01,FX-108,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Air in brake line,Bled brake system,None,4.9,T07
+FL-0337,2025-03-01,FX-110,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,7.2,T09
+FL-0338,2025-03-04,FX-107,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Seized piston,Replaced brake piston and seals,Brake piston kit,3.0,T06
+FL-0339,2025-03-05,FX-101,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,4.6,T08
+FL-0340,2025-03-06,FX-114,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,3.5,T03
+FL-0341,2025-03-08,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.2,T02
+FL-0342,2025-03-09,FX-103,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,5.9,T08
+FL-0343,2025-03-09,FX-110,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,1.3,T04
+FL-0344,2025-03-10,FX-112,TF-450,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Corroded linkage,Replaced linkage bolt,Linkage bolt,8.3,T04
+FL-0345,2025-03-13,FX-111,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,5.1,T07
+FL-0346,2025-03-15,FX-103,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Loose fitting,"Retorqued fitting, checked for leaks",None,2.0,T04
+FL-0347,2025-03-15,FX-105,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,3.8,T10
+FL-0348,2025-03-17,FX-102,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,3.8,T08
+FL-0349,2025-03-23,FX-102,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,5.6,T08
+FL-0350,2025-03-24,FX-111,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.7,T02
+FL-0351,2025-03-24,FX-112,TF-450,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,10.4,T02
+FL-0352,2025-03-25,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.7,T05
+FL-0353,2025-03-28,FX-103,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,9.6,T11
+FL-0354,2025-03-30,FX-107,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,6.4,T10
+FL-0355,2025-03-30,FX-112,TF-450,Engine,Oil filter,ENG-655,Metal particles on chip detector,Clogged filter element,Replaced oil filter,Oil filter element,1.7,T01
+FL-0356,2025-03-30,FX-112,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,4.4,T08
+FL-0357,2025-04-01,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Air in brake line,Bled brake system,None,4.4,T03
+FL-0358,2025-04-01,FX-115,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,5.2,T03
+FL-0359,2025-04-02,FX-112,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,3.1,T04
+FL-0360,2025-04-03,FX-112,TF-450,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Proximity switch misadjusted,Adjusted and tested switch,None,10.3,T05
+FL-0361,2025-04-04,FX-113,TF-300,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bypass valve stuck,Replaced bypass valve,Bypass valve,3.7,T11
+FL-0362,2025-04-04,FX-115,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Air in brake line,Bled brake system,None,5.5,T07
+FL-0363,2025-04-05,FX-102,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Loose fitting,"Retorqued fitting, checked for leaks",None,3.2,T01
+FL-0364,2025-04-05,FX-111,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.8,T06
+FL-0365,2025-04-05,FX-111,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,6.2,T09
+FL-0366,2025-04-09,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,5.2,T12
+FL-0367,2025-04-09,FX-107,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,3.4,T05
+FL-0368,2025-04-10,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.0,T05
+FL-0369,2025-04-12,FX-112,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.5,T07
+FL-0370,2025-04-14,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Seized piston,Replaced brake piston and seals,Brake piston kit,5.7,T12
+FL-0371,2025-04-15,FX-113,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,5.2,T02
+FL-0372,2025-04-17,FX-110,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Harness connector corroded,Cleaned and resealed connector,None,8.4,T09
+FL-0373,2025-04-17,FX-114,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,6.7,T08
+FL-0374,2025-04-20,FX-102,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,6.5,T11
+FL-0375,2025-04-21,FX-105,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Proximity switch misadjusted,Adjusted and tested switch,None,6.1,T10
+FL-0376,2025-04-21,FX-109,TF-300,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,2.7,T06
+FL-0377,2025-04-21,FX-110,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,7.9,T03
+FL-0378,2025-04-22,FX-109,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Loose fitting,"Retorqued fitting, checked for leaks",None,2.5,T06
+FL-0379,2025-04-25,FX-104,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Loose fitting,"Retorqued fitting, checked for leaks",None,6.5,T06
+FL-0380,2025-04-25,FX-108,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,3.8,T05
+FL-0381,2025-04-30,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.1,T10
+FL-0382,2025-05-01,FX-109,TF-300,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Corroded linkage,Replaced linkage bolt,Linkage bolt,8.6,T08
+FL-0383,2025-05-02,FX-107,TF-300,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Corroded linkage,Replaced linkage bolt,Linkage bolt,4.4,T12
+FL-0384,2025-05-03,FX-101,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,4.0,T03
+FL-0385,2025-05-03,FX-103,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,5.3,T01
+FL-0386,2025-05-03,FX-115,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Harness connector corroded,Cleaned and resealed connector,None,7.6,T06
+FL-0387,2025-05-05,FX-111,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,1.6,T09
+FL-0388,2025-05-05,FX-112,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Seized piston,Replaced brake piston and seals,Brake piston kit,4.1,T10
+FL-0389,2025-05-09,FX-111,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,3.0,T05
+FL-0390,2025-05-10,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.7,T05
+FL-0391,2025-05-11,FX-103,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Failed pump motor,Replaced boost pump,Fuel boost pump,5.2,T01
+FL-0392,2025-05-12,FX-102,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.9,T03
+FL-0393,2025-05-14,FX-106,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,2.0,T12
+FL-0394,2025-05-15,FX-112,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Fuel nozzle fouling,Cleaned fuel nozzles,None,5.2,T09
+FL-0395,2025-05-17,FX-112,TF-450,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Seized piston,Replaced brake piston and seals,Brake piston kit,5.9,T06
+FL-0396,2025-05-17,FX-113,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,3.4,T07
+FL-0397,2025-05-18,FX-107,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,3.9,T06
+FL-0398,2025-05-21,FX-107,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,3.1,T06
+FL-0399,2025-05-21,FX-113,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,5.7,T08
+FL-0400,2025-05-22,FX-110,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,3.2,T10
+FL-0401,2025-05-22,FX-112,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Overloaded circuit,"Reduced load, tested circuit",None,2.8,T08
+FL-0402,2025-05-23,FX-101,TF-300,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bypass valve stuck,Replaced bypass valve,Bypass valve,4.3,T04
+FL-0403,2025-05-23,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.2,T07
+FL-0404,2025-05-23,FX-110,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,2.7,T04
+FL-0405,2025-05-24,FX-115,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Proximity switch misadjusted,Adjusted and tested switch,None,4.2,T09
+FL-0406,2025-05-26,FX-106,TF-450,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,10.9,T06
+FL-0407,2025-05-26,FX-114,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,4.2,T06
+FL-0408,2025-05-28,FX-106,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,7.5,T05
+FL-0409,2025-05-28,FX-110,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Loose fitting,"Retorqued fitting, checked for leaks",None,2.8,T08
+FL-0410,2025-05-31,FX-115,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Worn pump bearing,Replaced boost pump,Fuel boost pump,3.9,T02
+FL-0411,2025-06-03,FX-109,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,2.7,T08
+FL-0412,2025-06-03,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,3.7,T11
+FL-0413,2025-06-05,FX-104,TF-450,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Worn brake discs,Replaced brake disc stack,Brake disc set,4.0,T02
+FL-0414,2025-06-06,FX-102,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,2.8,T06
+FL-0415,2025-06-06,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.5,T10
+FL-0416,2025-06-07,FX-107,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,1.5,T05
+FL-0417,2025-06-07,FX-111,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,7.8,T03
+FL-0418,2025-06-09,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.9,T02
+FL-0419,2025-06-14,FX-113,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,4.3,T02
+FL-0420,2025-06-15,FX-104,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,8.4,T05
+FL-0421,2025-06-17,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Seized piston,Replaced brake piston and seals,Brake piston kit,2.9,T05
+FL-0422,2025-06-20,FX-108,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Loose fitting,"Retorqued fitting, checked for leaks",None,4.6,T06
+FL-0423,2025-06-22,FX-111,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Air in brake line,Bled brake system,None,3.5,T08
+FL-0424,2025-06-22,FX-113,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Worn brushes,Replaced generator brushes,Brush set,7.2,T06
+FL-0425,2025-06-26,FX-107,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Low oil quantity,"Serviced oil, checked for leaks",None,2.8,T05
+FL-0426,2025-06-29,FX-110,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,2.1,T06
+FL-0427,2025-06-30,FX-114,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,4.3,T11
+FL-0428,2025-07-01,FX-104,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Fuel nozzle fouling,Cleaned fuel nozzles,None,7.5,T11
+FL-0429,2025-07-02,FX-108,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,3.1,T10
+FL-0430,2025-07-03,FX-102,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,6.8,T05
+FL-0431,2025-07-03,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.7,T11
+FL-0432,2025-07-06,FX-102,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,8.0,T01
+FL-0433,2025-07-06,FX-105,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,6.5,T10
+FL-0434,2025-07-07,FX-103,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Worn brushes,Replaced generator brushes,Brush set,3.5,T02
+FL-0435,2025-07-07,FX-109,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Corroded linkage,Replaced linkage bolt,Linkage bolt,6.1,T05
+FL-0436,2025-07-08,FX-113,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,3.3,T04
+FL-0437,2025-07-09,FX-114,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,7.9,T12
+FL-0438,2025-07-10,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,4.8,T11
+FL-0439,2025-07-10,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.4,T03
+FL-0440,2025-07-11,FX-106,TF-450,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,4.1,T10
+FL-0441,2025-07-12,FX-114,TF-450,Engine,Engine oil system,ENG-601,Low oil pressure indication,Oil pump wear,Replaced oil pump,Oil pump,3.8,T02
+FL-0442,2025-07-17,FX-106,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,3.3,T05
+FL-0443,2025-07-18,FX-106,TF-450,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Clogged inlet screen,Cleaned inlet screen,None,2.5,T02
+FL-0444,2025-07-20,FX-103,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,3.4,T04
+FL-0445,2025-07-20,FX-109,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,3.6,T11
+FL-0446,2025-07-20,FX-110,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,1.2,T09
+FL-0447,2025-07-20,FX-115,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,2.8,T10
+FL-0448,2025-07-21,FX-114,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,9.5,T05
+FL-0449,2025-07-25,FX-104,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,3.2,T05
+FL-0450,2025-07-26,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.6,T11
+FL-0451,2025-07-28,FX-104,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,4.7,T10
+FL-0452,2025-07-28,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.9,T05
+FL-0453,2025-07-29,FX-104,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,4.0,T07
+FL-0454,2025-07-29,FX-110,TF-450,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Failed pump motor,Replaced boost pump,Fuel boost pump,3.3,T07
+FL-0455,2025-08-01,FX-104,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Clogged filter element,Replaced oil filter,Oil filter element,1.8,T10
+FL-0456,2025-08-03,FX-110,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,5.3,T11
+FL-0457,2025-08-04,FX-110,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,1.1,T10
+FL-0458,2025-08-04,FX-113,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,7.7,T03
+FL-0459,2025-08-08,FX-101,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Loose fitting,"Retorqued fitting, checked for leaks",None,4.7,T03
+FL-0460,2025-08-09,FX-104,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Clogged filter element,Replaced oil filter,Oil filter element,4.8,T04
+FL-0461,2025-08-09,FX-105,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Degraded circuit breaker,Replaced circuit breaker,Circuit breaker,1.8,T03
+FL-0462,2025-08-10,FX-113,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,2.6,T07
+FL-0463,2025-08-12,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.1,T07
+FL-0464,2025-08-12,FX-114,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,5.6,T12
+FL-0465,2025-08-13,FX-112,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,3.9,T07
+FL-0466,2025-08-13,FX-113,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,5.8,T02
+FL-0467,2025-08-14,FX-102,TF-450,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Clogged inlet screen,Cleaned inlet screen,None,4.6,T03
+FL-0468,2025-08-14,FX-113,TF-300,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Overloaded circuit,"Reduced load, tested circuit",None,1.7,T10
+FL-0469,2025-08-16,FX-104,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,5.7,T12
+FL-0470,2025-08-16,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Seized piston,Replaced brake piston and seals,Brake piston kit,6.0,T03
+FL-0471,2025-08-19,FX-114,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,4.2,T03
+FL-0472,2025-08-20,FX-104,TF-450,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,2.9,T11
+FL-0473,2025-08-20,FX-104,TF-450,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,6.8,T05
+FL-0474,2025-08-20,FX-114,TF-450,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Corroded linkage,Replaced linkage bolt,Linkage bolt,8.6,T02
+FL-0475,2025-08-23,FX-103,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,5.3,T03
+FL-0476,2025-08-23,FX-111,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Harness connector corroded,Cleaned and resealed connector,None,3.7,T06
+FL-0477,2025-08-24,FX-109,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,4.1,T07
+FL-0478,2025-08-24,FX-114,TF-450,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,3.9,T10
+FL-0479,2025-08-26,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.4,T07
+FL-0480,2025-08-26,FX-104,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,4.4,T07
+FL-0481,2025-08-27,FX-109,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.5,T02
+FL-0482,2025-08-28,FX-108,TF-450,Engine,Engine oil system,ENG-601,Low oil pressure indication,Faulty pressure transmitter,Replaced pressure transmitter,Pressure transmitter,7.8,T12
+FL-0483,2025-08-29,FX-104,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,3.1,T02
+FL-0484,2025-08-30,FX-102,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,3.1,T01
+FL-0485,2025-08-31,FX-107,TF-300,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Corroded linkage,Replaced linkage bolt,Linkage bolt,5.1,T10
+FL-0486,2025-08-31,FX-112,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,6.8,T02
+FL-0487,2025-09-01,FX-107,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,8.0,T05
+FL-0488,2025-09-02,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.4,T10
+FL-0489,2025-09-02,FX-113,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,3.6,T03
+FL-0490,2025-09-03,FX-113,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,5.0,T04
+FL-0491,2025-09-05,FX-104,TF-450,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Air in brake line,Bled brake system,None,2.2,T05
+FL-0492,2025-09-06,FX-105,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Fuel nozzle fouling,Cleaned fuel nozzles,None,8.6,T06
+FL-0493,2025-09-07,FX-111,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Worn brushes,Replaced generator brushes,Brush set,6.8,T05
+FL-0494,2025-09-10,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.5,T04
+FL-0495,2025-09-11,FX-103,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Worn pump bearing,Replaced boost pump,Fuel boost pump,2.6,T01
+FL-0496,2025-09-11,FX-110,TF-450,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,2.6,T06
+FL-0497,2025-09-13,FX-104,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,5.1,T05
+FL-0498,2025-09-17,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.1,T08
+FL-0499,2025-09-19,FX-103,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,3.9,T10
+FL-0500,2025-09-19,FX-113,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,5.3,T07
+FL-0501,2025-09-20,FX-107,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,9.2,T10
+FL-0502,2025-09-21,FX-105,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,4.3,T08
+FL-0503,2025-09-21,FX-112,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,3.4,T06
+FL-0504,2025-09-22,FX-103,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,8.2,T04
+FL-0505,2025-09-22,FX-107,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Oil pump wear,Replaced oil pump,Oil pump,2.8,T04
+FL-0506,2025-09-22,FX-115,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,7.0,T09
+FL-0507,2025-09-24,FX-110,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Loose fitting,"Retorqued fitting, checked for leaks",None,5.2,T11
+FL-0508,2025-09-25,FX-110,TF-450,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bypass valve stuck,Replaced bypass valve,Bypass valve,1.9,T08
+FL-0509,2025-09-25,FX-114,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,5.5,T10
+FL-0510,2025-09-26,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.3,T01
+FL-0511,2025-09-26,FX-108,TF-450,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,9.2,T10
+FL-0512,2025-09-26,FX-109,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,5.1,T03
+FL-0513,2025-09-27,FX-115,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Internal pump wear,Replaced hydraulic pump,Hydraulic pump,7.5,T03
+FL-0514,2025-09-28,FX-104,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,1.5,T08
+FL-0515,2025-09-28,FX-107,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,5.1,T10
+FL-0516,2025-09-29,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.2,T10
+FL-0517,2025-09-30,FX-105,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Proximity switch misadjusted,Adjusted and tested switch,None,9.5,T02
+FL-0518,2025-10-02,FX-102,TF-450,Electrical,Circuit breaker,ELC-715,Circuit breaker trips repeatedly,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,1.6,T03
+FL-0519,2025-10-04,FX-107,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Chafed wire shorting to structure,Repaired and rerouted wire bundle,Wire clamp,1.4,T06
+FL-0520,2025-10-05,FX-112,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,2.4,T12
+FL-0521,2025-10-07,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,4.4,T03
+FL-0522,2025-10-07,FX-109,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Worn brushes,Replaced generator brushes,Brush set,8.0,T07
+FL-0523,2025-10-08,FX-102,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,2.3,T01
+FL-0524,2025-10-08,FX-112,TF-450,Landing gear,Landing gear actuator,LG-412,Slow gear retraction,Proximity switch misadjusted,Adjusted and tested switch,None,5.5,T02
+FL-0525,2025-10-09,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Seized piston,Replaced brake piston and seals,Brake piston kit,3.1,T07
+FL-0526,2025-10-10,FX-102,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,9.8,T12
+FL-0527,2025-10-13,FX-106,TF-450,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,3.1,T11
+FL-0528,2025-10-13,FX-106,TF-450,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Worn brake discs,Replaced brake disc stack,Brake disc set,5.5,T12
+FL-0529,2025-10-14,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.9,T10
+FL-0530,2025-10-16,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.8,T06
+FL-0531,2025-10-16,FX-108,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,4.9,T10
+FL-0532,2025-10-18,FX-102,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.6,T11
+FL-0533,2025-10-18,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,8.9,T07
+FL-0534,2025-10-18,FX-113,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,9.0,T02
+FL-0535,2025-10-19,FX-114,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Loose fitting,"Retorqued fitting, checked for leaks",None,5.7,T03
+FL-0536,2025-10-20,FX-101,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,4.6,T03
+FL-0537,2025-10-22,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,7.7,T02
+FL-0538,2025-10-24,FX-110,TF-450,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,3.8,T09
+FL-0539,2025-10-25,FX-112,TF-450,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Air in brake line,Bled brake system,None,3.0,T01
+FL-0540,2025-10-27,FX-101,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,2.7,T12
+FL-0541,2025-10-27,FX-114,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,5.0,T03
+FL-0542,2025-10-29,FX-101,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Worn brake discs,Replaced brake disc stack,Brake disc set,4.3,T12
+FL-0543,2025-10-29,FX-108,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,5.7,T03
+FL-0544,2025-10-31,FX-101,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,7.9,T01
+FL-0545,2025-10-31,FX-101,TF-300,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,5.5,T01
+FL-0546,2025-10-31,FX-114,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Faulty thermocouple,Replaced thermocouple probe,Thermocouple probe,9.9,T02
+FL-0547,2025-11-01,FX-105,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.2,T06
+FL-0548,2025-11-02,FX-104,TF-450,Engine,Turbine temperature probe,ENG-640,High EGT indication,Harness connector corroded,Cleaned and resealed connector,None,3.6,T01
+FL-0549,2025-11-02,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,4.8,T05
+FL-0550,2025-11-02,FX-106,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Worn brushes,Replaced generator brushes,Brush set,5.0,T03
+FL-0551,2025-11-02,FX-110,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,2.4,T08
+FL-0552,2025-11-03,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Seized piston,Replaced brake piston and seals,Brake piston kit,5.9,T03
+FL-0553,2025-11-04,FX-105,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Worn brake discs,Replaced brake disc stack,Brake disc set,5.5,T05
+FL-0554,2025-11-05,FX-110,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Worn pump bearing,Replaced boost pump,Fuel boost pump,4.1,T11
+FL-0555,2025-11-08,FX-102,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,3.1,T02
+FL-0556,2025-11-10,FX-105,TF-300,Engine,Turbine temperature probe,ENG-640,EGT reading erratic,Fuel nozzle fouling,Cleaned fuel nozzles,None,7.4,T02
+FL-0557,2025-11-14,FX-113,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Proximity switch misadjusted,Adjusted and tested switch,None,8.2,T10
+FL-0558,2025-11-15,FX-103,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Low oil quantity,"Serviced oil, checked for leaks",None,2.5,T02
+FL-0559,2025-11-15,FX-107,TF-300,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Clogged inlet screen,Cleaned inlet screen,None,4.7,T12
+FL-0560,2025-11-18,FX-106,TF-450,Fuel,Fuel boost pump,FUEL-520,Pump noise during start,Failed pump motor,Replaced boost pump,Fuel boost pump,3.5,T12
+FL-0561,2025-11-18,FX-113,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,4.8,T04
+FL-0562,2025-11-19,FX-113,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Clogged filter element,Replaced oil filter,Oil filter element,2.2,T03
+FL-0563,2025-11-19,FX-115,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Failed pump motor,Replaced boost pump,Fuel boost pump,3.9,T02
+FL-0564,2025-11-20,FX-113,TF-300,Engine,Oil filter,ENG-655,Metal particles on chip detector,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,3.0,T04
+FL-0565,2025-11-21,FX-114,TF-450,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,8.9,T06
+FL-0566,2025-11-21,FX-115,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,7.3,T12
+FL-0567,2025-11-25,FX-105,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Corroded linkage,Replaced linkage bolt,Linkage bolt,8.7,T11
+FL-0568,2025-11-28,FX-113,TF-300,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bypass valve stuck,Replaced bypass valve,Bypass valve,4.4,T11
+FL-0569,2025-11-28,FX-114,TF-450,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Low oil quantity,"Serviced oil, checked for leaks",None,5.9,T12
+FL-0570,2025-11-28,FX-115,TF-300,Landing gear,Wheel brake assembly,BRK-310,Uneven brake wear,Worn brake discs,Replaced brake disc stack,Brake disc set,2.1,T08
+FL-0571,2025-11-29,FX-109,TF-300,Engine,Engine oil system,ENG-601,Low oil pressure indication,Oil pump wear,Replaced oil pump,Oil pump,6.6,T12
+FL-0572,2025-12-02,FX-108,TF-450,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Seized piston,Replaced brake piston and seals,Brake piston kit,2.4,T03
+FL-0573,2025-12-03,FX-107,TF-300,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Loose fitting,"Retorqued fitting, checked for leaks",None,5.2,T10
+FL-0574,2025-12-04,FX-106,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,5.2,T09
+FL-0575,2025-12-05,FX-103,TF-300,Landing gear,Wheel brake assembly,BRK-310,Brake overheat indication,Seized piston,Replaced brake piston and seals,Brake piston kit,2.0,T07
+FL-0576,2025-12-05,FX-113,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Low oil quantity,"Serviced oil, checked for leaks",None,5.8,T05
+FL-0577,2025-12-06,FX-105,TF-300,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,2.5,T07
+FL-0578,2025-12-06,FX-107,TF-300,Landing gear,Landing gear actuator,LG-412,Gear door not closing,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,11.3,T05
+FL-0579,2025-12-07,FX-105,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Oil pump wear,Replaced oil pump,Oil pump,4.2,T08
+FL-0580,2025-12-07,FX-110,TF-450,Engine,Oil filter,ENG-655,Oil filter bypass indication,Bearing wear debris,"Replaced filter, started oil sampling program",Oil filter element,4.7,T07
+FL-0581,2025-12-07,FX-115,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,1.6,T07
+FL-0582,2025-12-08,FX-115,TF-300,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,3.0,T08
+FL-0583,2025-12-11,FX-106,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,6.4,T01
+FL-0584,2025-12-11,FX-110,TF-450,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Proximity switch misadjusted,Adjusted and tested switch,None,11.3,T04
+FL-0585,2025-12-13,FX-107,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pump case drain flow high,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,3.1,T07
+FL-0586,2025-12-13,FX-108,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,6.6,T07
+FL-0587,2025-12-15,FX-106,TF-450,Landing gear,Landing gear actuator,LG-412,Gear unsafe light on,Hydraulic leak at actuator,Replaced actuator seals,Actuator seal kit,5.9,T04
+FL-0588,2025-12-15,FX-106,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Fluid leak at actuator rod,Cracked hydraulic line,Replaced hydraulic line,Hydraulic line,3.8,T12
+FL-0589,2025-12-15,FX-111,TF-300,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Contaminated fluid,"Flushed system, replaced filter",Hydraulic filter element,5.1,T09
+FL-0590,2025-12-18,FX-109,TF-300,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Failed voltage regulator,Replaced voltage regulator,Voltage regulator,7.4,T12
+FL-0591,2025-12-18,FX-112,TF-450,Electrical,Engine-driven generator,ELC-702,Low generator output voltage,Damaged wiring,Repaired wire and checked circuit,Wire splice kit,5.8,T09
+FL-0592,2025-12-19,FX-103,TF-300,Hydraulic,Hydraulic pump,HYD-101,Pressure fluctuation on gauge,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,3.1,T06
+FL-0593,2025-12-22,FX-110,TF-450,Landing gear,Wheel brake assembly,BRK-310,Spongy brake pedal,Air in brake line,Bled brake system,None,2.1,T03
+FL-0594,2025-12-23,FX-105,TF-300,Electrical,Circuit breaker,ELC-715,Intermittent equipment power loss,Overloaded circuit,"Reduced load, tested circuit",None,1.8,T08
+FL-0595,2025-12-25,FX-104,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Loose fitting,"Retorqued fitting, checked for leaks",None,2.7,T01
+FL-0596,2025-12-27,FX-105,TF-300,Engine,Engine oil system,ENG-601,Oil pressure fluctuation,Low oil quantity,"Serviced oil, checked for leaks",None,5.9,T07
+FL-0597,2025-12-29,FX-101,TF-300,Fuel,Fuel boost pump,FUEL-520,Low fuel pressure warning,Worn pump bearing,Replaced boost pump,Fuel boost pump,3.1,T04
+FL-0598,2025-12-29,FX-104,TF-450,Electrical,Engine-driven generator,ELC-702,Generator off-line caution,Worn brushes,Replaced generator brushes,Brush set,3.9,T11
+FL-0599,2025-12-31,FX-108,TF-450,Hydraulic,Hydraulic actuator,HYD-204,Slow actuator movement,Damaged rod seal,Replaced actuator rod seal,Rod seal kit,3.4,T06
+FL-0600,2025-12-31,FX-108,TF-450,Hydraulic,Hydraulic pump,HYD-101,Low system pressure in flight,Worn pump seal,Replaced pump shaft seal,Pump shaft seal,5.7,T11
