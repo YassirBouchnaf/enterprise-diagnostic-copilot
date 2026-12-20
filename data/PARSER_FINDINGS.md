@@ -23,3 +23,20 @@ Not tested yet: Airframe 523, 954 and Powerplant 452, 457.
 ## Known limitations
 - Dimension drawings and some merged-cell tables are not read correctly.
 - Possible future fix: render the page as an image and read it with a vision model.
+
+## Footer removal
+- The footer is the printed page number at the bottom of a page (`9-97`, `xix`).
+- The text order inside the PDF is not reliable. The footer was the last line on most pages, but the first or a middle line on 15 of 17 tested pages. So the parser uses the position on the page.
+- Rule: a word is a footer if it has the footer shape and sits below 92% of the page height. Real footers were measured at 0.94, real content reaches about 0.90.
+- Airframe: 1050 pages with exactly 1 footer word, 2 with none (cover and title page), 0 with two or more.
+- Powerplant: 498 pages with exactly 1 footer word, 2 with none (not inspected yet), 0 with two or more.
+- Pages 20 and 23 (Airframe) are tables of contents with many footer-like entries. The position rule keeps them.
+- Page 395 (Airframe) contains only a page number, so its text is empty after cleaning.
+
+## Hyphens
+- 233 lines end with a hyphen in the Airframe manual.
+- 35 were checked (15 first, 20 random): all are real compound hyphens (fixed-wing, high-performance). No rule is applied, because joining them would destroy words.
+- Not checked: the Powerplant manual.
+
+## Other known limitation
+- Words cut by a stray space, for example "configu ration" (Airframe, page 38). Not measured.
