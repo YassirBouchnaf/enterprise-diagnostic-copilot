@@ -13,7 +13,7 @@ Page numbers are PDF (viewer) pages.
 | 453 | Powerplant | Diagram | No table found (correct). |
 | 680 | Airframe | Normal text (control page) | No table found (correct). |
 
-Not tested yet: Airframe 523, 954 and Powerplant 452, 457.
+
 
 ## Decisions
 - Keep the plain text of every page, and add tables when the finder finds them.
@@ -46,7 +46,7 @@ Not tested yet: Airframe 523, 954 and Powerplant 452, 457.
 - It is slow. Parsing with tables took 519 seconds for the Airframe manual (1052 pages) and 266 seconds for the Powerplant (500 pages). Text alone takes about 25 seconds for the Airframe. So we parse once and save the result to `data/parsed/`.
 - Found: 91 tables in the Airframe, 30 in the Powerplant. These are counts of what the finder found, not of all the tables in the manuals.
 - Page 513: the plain text is scrambled, and the finder gives 1 clean table. Page 386 is missed.
-- Hard pages with no table found, which matches their type: Airframe 447, 523, 954 and Powerplant 453, 452, 457. Not checked yet: whether the plain text of the symbol pages (954, 457) is readable.
+- Hard pages with no table found, which matches their type: Airframe 447, 523, 954 and Powerplant 453, 452, 457. Symbol pages 954 (Airframe) and 457 (Powerplant) are read correctly: degree signs and numbers stay together.
 
 ## Sections and chapters
 - Both PDFs have a table of contents (1594 entries in the Airframe).
@@ -57,3 +57,9 @@ Not tested yet: Airframe 523, 954 and Powerplant 452, 457.
 
 ## Saved output
 - `data/parsed/*.json`: 3.9 MB (Airframe) and 2.0 MB (Powerplant). Ignored by Git. Recreate with `src/ingestion/run_ingestion.py` (about 13 minutes).
+
+## Known limitations (current)
+- Airframe page 386: dimension drawing. Labels and numbers are separated, and the table finder finds nothing.
+- Powerplant page 210: a large table with merged cells gives repeated headers and columns named Col2, Col3.
+- Airframe page 38: a word cut by a stray space ("configu ration"), which a keyword search would miss.
+- The minus sign can be a long dash (for example "–15 °F" on Airframe page 954). An exact search for "-15" would not match it.
