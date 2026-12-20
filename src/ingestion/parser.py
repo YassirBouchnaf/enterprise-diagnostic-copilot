@@ -28,39 +28,86 @@ def read_page_text(page):
         return page.get_text(clip=keep)
     return page.get_text()
 
-def parse_pdf(path):
+def read_tables(page):
+    """Find the tables on a page and return each one as markdown text."""
+    tables = []
+    for table in page.find_tables().tables:
+        tables.append(table.to_markdown())
+    return tables
+
+def build_sections(doc):
+    """For each page, find the title of the latest table-of-contents entry."""
+    sections = [""] * len(doc)
+    for level, title, start in doc.get_toc():
+        if start < 1:
+            continue
+        for index in range(start - 1, len(doc)):
+            sections[index] = title.strip()
+    return sections
+
+def build_chapters(doc):
+    """For each page, find its chapter, like 'Chapter 12: Hydraulic & Pneumatic Power Systems'."""
+    toc = doc.get_toc()
+    chapters = [""] * len(doc)
+    for number, (level, title, start) in enumerate(toc):
+        title = title.strip()
+        if start < 1:
+            continue
+        if title.startswith("Chapter "):
+            name = title + ": " + toc[number + 1][1].strip()
+        elif title in ("Glossary", "Index"):
+            name = title
+        else:
+            continue
+        for index in range(start - 1, len(doc)):
+            chapters[index] = name
+    return chapters
+
+def parse_pdf(path, with_tables=True):
     """Read a PDF and return one record per page."""
     doc = pymupdf.open(path)
     source = Path(path).name
     pages = []
+    sections = build_sections(doc)
+    chapters = build_chapters(doc)
     for index, page in enumerate(doc):
         pages.append({
             "source": source,
+            "section": sections[index],
+            "chapter": chapters[index],
             "page": index + 1,  # viewer page number, starts at 1
             "text": clean_text(read_page_text(page)),
+            "tables": read_tables(page) if with_tables else [],
+
         })
     return pages
 
 
 if __name__ == "__main__":
     import sys
+    import time
 
     sys.stdout.reconfigure(encoding="utf-8")
 
-    pages = parse_pdf("data/raw_manuals/faa-amt-airframe-8083-31B.pdf")
-    print("Pages:", len(pages))
+    start = time.perf_counter()
+    pages = parse_pdf("data/raw_manuals/faa-amt-airframe-8083-31B.pdf", with_tables=False)
+    seconds = round(time.perf_counter() - start)
+    print("Pages:", len(pages), "| time:", seconds, "seconds")
 
     record = pages[512]
     print("Record:", record["source"], "| page", record["page"], "|", len(record["text"]), "characters")
+    print("Tables on page 513:", len(record["tables"]))
+    print("Tables in the whole manual:", sum(len(p["tables"]) for p in pages))
 
     empty = sum(1 for p in pages if p["text"].strip() == "")
     print("Pages with no text:", empty)
 
-    for p in pages:
-        if p["text"].strip() == "":
-            print("Empty page:", p["page"])
-
-    cleaned = pages[512]["text"]
-    print("Page 513 lines after cleaning:", len(cleaned.split("\n")))
+    print("Section of page 513:", record["section"])
+    print("Section of page 700:", pages[699]["section"])
+    print("Section of page 10:", repr(pages[9]["section"]))
     
-    print("Last line of page 513:", cleaned.split("\n")[-1])
+    print("Chapter of page 520:", pages[519]["chapter"])
+    print("Chapter of page 700:", pages[699]["chapter"])
+    print("Chapter of page 1000:", pages[999]["chapter"])
+    print("Chapter of page 1040:", pages[1039]["chapter"])
+    print("Different chapter labels:", len(set(p["chapter"] for p in pages)))

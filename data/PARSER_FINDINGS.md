@@ -40,3 +40,20 @@ Not tested yet: Airframe 523, 954 and Powerplant 452, 457.
 
 ## Other known limitation
 - Words cut by a stray space, for example "configu ration" (Airframe, page 38). Not measured.
+
+## Tables
+- Tool: PyMuPDF table finder, default strategy.
+- It is slow. Parsing with tables took 519 seconds for the Airframe manual (1052 pages) and 266 seconds for the Powerplant (500 pages). Text alone takes about 25 seconds for the Airframe. So we parse once and save the result to `data/parsed/`.
+- Found: 91 tables in the Airframe, 30 in the Powerplant. These are counts of what the finder found, not of all the tables in the manuals.
+- Page 513: the plain text is scrambled, and the finder gives 1 clean table. Page 386 is missed.
+- Hard pages with no table found, which matches their type: Airframe 447, 523, 954 and Powerplant 453, 452, 457. Not checked yet: whether the plain text of the symbol pages (954, 457) is readable.
+
+## Sections and chapters
+- Both PDFs have a table of contents (1594 entries in the Airframe).
+- Section = the latest entry that starts at or before the page. Chapter = "Chapter N" plus the title of the next entry, plus Glossary and Index.
+- Airframe has 20 chapter labels (17 chapters, Glossary, Index, empty front pages). Powerplant has 14 (11 chapters, Glossary, Index, empty front pages).
+- A section can be vague when several entries start on the same page (page 520 gives "Introduction"), which is why the chapter is stored too.
+- Empty pages: Airframe 2 (the cover and page 395, which holds only a page number), Powerplant 1 (not inspected).
+
+## Saved output
+- `data/parsed/*.json`: 3.9 MB (Airframe) and 2.0 MB (Powerplant). Ignored by Git. Recreate with `src/ingestion/run_ingestion.py` (about 13 minutes).
